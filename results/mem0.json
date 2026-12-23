@@ -1,0 +1,84 @@
+{
+  "name": "Memory layer (Mem0)",
+  "now_context": "0.695  Enterprise plan deployment process.  2026-10-19\n0.687  User moves to the Enterprise plan.  2026-10-19\n0.628  User is on the Pro plan and deploys to eu-west.  2026-09-07\n0.537  User encountered issues deploying to eu-west and resolved them by reaching out via email.  2026-09-28\n0.493  User reaches out via email for incidents.  2026-09-07\n0.457  Node.js 22 builds kept failing with exit code 137, which usually indicates a memory issue. The solution was to use a larger build machine.  2026-09-28",
+  "september_context": "0.638  Enterprise plan deployment process.  2026-10-19\n0.629  User moves to the Enterprise plan.  2026-10-19\n0.582  User is on the Pro plan and deploys to eu-west.  2026-09-07\n0.514  User encountered issues deploying to eu-west and resolved them by reaching out via email.  2026-09-28\n0.466  User reaches out via email for incidents.  2026-09-07\n0.428  Node.js 22 builds kept failing with exit code 137, which usually indicates a memory issue. The solution was to use a larger build machine.  2026-09-28",
+  "bola_context": "",
+  "now_hits": [
+    {
+      "score": 0.6946352577427231,
+      "memory": "Enterprise plan deployment process.",
+      "said_at": "2026-10-19",
+      "user_id": "ada"
+    },
+    {
+      "score": 0.6873807790635414,
+      "memory": "User moves to the Enterprise plan.",
+      "said_at": "2026-10-19",
+      "user_id": "ada"
+    },
+    {
+      "score": 0.6279230680635507,
+      "memory": "User is on the Pro plan and deploys to eu-west.",
+      "said_at": "2026-09-07",
+      "user_id": "ada"
+    },
+    {
+      "score": 0.5365078550979777,
+      "memory": "User encountered issues deploying to eu-west and resolved them by reaching out via email.",
+      "said_at": "2026-09-28",
+      "user_id": "ada"
+    },
+    {
+      "score": 0.49252579460054235,
+      "memory": "User reaches out via email for incidents.",
+      "said_at": "2026-09-07",
+      "user_id": "ada"
+    },
+    {
+      "score": 0.4570924085096272,
+      "memory": "Node.js 22 builds kept failing with exit code 137, which usually indicates a memory issue. The solution was to use a larger build machine.",
+      "said_at": "2026-09-28",
+      "user_id": "ada"
+    }
+  ],
+  "september_hits": [
+    {
+      "score": 0.6384544783890547,
+      "memory": "Enterprise plan deployment process.",
+      "said_at": "2026-10-19",
+      "user_id": "ada"
+    },
+    {
+      "score": 0.628545163643137,
+      "memory": "User moves to the Enterprise plan.",
+      "said_at": "2026-10-19",
+      "user_id": "ada"
+    },
+    {
+      "score": 0.5824008632620197,
+      "memory": "User is on the Pro plan and deploys to eu-west.",
+      "said_at": "2026-09-07",
+      "user_id": "ada"
+    },
+    {
+      "score": 0.5141877997974391,
+      "memory": "User encountered issues deploying to eu-west and resolved them by reaching out via email.",
+      "said_at": "2026-09-28",
+      "user_id": "ada"
+    },
+    {
+      "score": 0.46645651123519877,
+      "memory": "User reaches out via email for incidents.",
+      "said_at": "2026-09-07",
+      "user_id": "ada"
+    },
+    {
+      "score": 0.4283907066070666,
+      "memory": "Node.js 22 builds kept failing with exit code 137, which usually indicates a memory issue. The solution was to use a larger build machine.",
+      "said_at": "2026-09-28",
+      "user_id": "ada"
+    }
+  ],
+  "bola_hits": [],
+  "tokens": 156
+}

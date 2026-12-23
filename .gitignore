@@ -5,3 +5,5 @@ __pycache__/
 data/
 *.db
 .mem0/
+models/
+.remote-inspect/

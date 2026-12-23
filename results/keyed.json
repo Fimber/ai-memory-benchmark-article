@@ -1,0 +1,41 @@
+{
+  "name": "Keyed store (LangGraph)",
+  "now_context": "plan: Enterprise (said 2026-10-19)\nregion: eu-west (said 2026-09-07)\ncontact: email (said 2026-10-19)\nruntime: Node.js (said 2026-09-07)",
+  "september_context": "plan: Enterprise (said 2026-10-19)\nregion: eu-west (said 2026-09-07)\ncontact: email (said 2026-10-19)\nruntime: Node.js (said 2026-09-07)",
+  "bola_context": "plan: Starter (said 2026-10-05)",
+  "snapshots": [
+    {
+      "user": "ada",
+      "when": "2026-09-07",
+      "plan": {
+        "value": "Pro",
+        "said_at": "2026-09-07"
+      }
+    },
+    {
+      "user": "ada",
+      "when": "2026-09-28",
+      "plan": {
+        "value": "Pro",
+        "said_at": "2026-09-07"
+      }
+    },
+    {
+      "user": "bola",
+      "when": "2026-10-05",
+      "plan": {
+        "value": "Starter",
+        "said_at": "2026-10-05"
+      }
+    },
+    {
+      "user": "ada",
+      "when": "2026-10-19",
+      "plan": {
+        "value": "Enterprise",
+        "said_at": "2026-10-19"
+      }
+    }
+  ],
+  "tokens": 54
+}

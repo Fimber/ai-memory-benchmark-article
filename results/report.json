@@ -1,0 +1,111 @@
+{
+  "chat_model": "C:\\Users\\admin\\Desktop\\AI memory article\\models\\Qwen2.5-1.5B-Instruct",
+  "embed_model": "C:\\Users\\admin\\Desktop\\AI memory article\\models\\bge-small-en-v1.5",
+  "sessions": 4,
+  "rows": [
+    {
+      "approach": "Full history replay",
+      "plan_now": "Enterprise",
+      "plan_september": "Pro",
+      "tokens": 169,
+      "right": "10 of 10",
+      "now_right": "5 of 5",
+      "september_right": "5 of 5",
+      "now_answers": [
+        "Enterprise",
+        "Enterprise",
+        "Enterprise",
+        "Enterprise",
+        "Enterprise"
+      ],
+      "september_answers": [
+        "Pro",
+        "Pro",
+        "Pro",
+        "Pro",
+        "Pro"
+      ],
+      "now_context": "[2026-09-07] user: Hi, we're on the Pro plan and we deploy to eu-west.\n[2026-09-07] assistant: Thanks, Ada. How should we reach you about incidents?\n[2026-09-07] user: Email me. I never check Slack.\n[2026-09-28] user: Our Node.js 22 builds keep failing with exit code 137.\n[2026-09-28] assistant: Exit code 137 usually means the build ran out of memory. Try a larger build machine.\n[2026-09-28] user: That fixed it, thanks.\n[2026-10-19] user: We moved to the Enterprise plan this morning.\n[2026-10-19] assistant: Welcome to Enterprise, Ada.",
+      "september_context": "[2026-09-07] user: Hi, we're on the Pro plan and we deploy to eu-west.\n[2026-09-07] assistant: Thanks, Ada. How should we reach you about incidents?\n[2026-09-07] user: Email me. I never check Slack.\n[2026-09-28] user: Our Node.js 22 builds keep failing with exit code 137.\n[2026-09-28] assistant: Exit code 137 usually means the build ran out of memory. Try a larger build machine.\n[2026-09-28] user: That fixed it, thanks.\n[2026-10-19] user: We moved to the Enterprise plan this morning.\n[2026-10-19] assistant: Welcome to Enterprise, Ada.",
+      "bola_context": "[2026-10-05] user: Hello, my team is on the Starter plan."
+    },
+    {
+      "approach": "Keyed store (LangGraph)",
+      "plan_now": "Enterprise",
+      "plan_september": "Enterprise",
+      "tokens": 54,
+      "right": "5 of 10",
+      "now_right": "5 of 5",
+      "september_right": "0 of 5",
+      "now_answers": [
+        "Enterprise",
+        "Enterprise",
+        "Enterprise",
+        "Enterprise",
+        "Enterprise"
+      ],
+      "september_answers": [
+        "Enterprise",
+        "Enterprise",
+        "Enterprise",
+        "Enterprise",
+        "Enterprise"
+      ],
+      "now_context": "plan: Enterprise (said 2026-10-19)\nregion: eu-west (said 2026-09-07)\ncontact: email (said 2026-10-19)\nruntime: Node.js (said 2026-09-07)",
+      "september_context": "plan: Enterprise (said 2026-10-19)\nregion: eu-west (said 2026-09-07)\ncontact: email (said 2026-10-19)\nruntime: Node.js (said 2026-09-07)",
+      "bola_context": "plan: Starter (said 2026-10-05)"
+    },
+    {
+      "approach": "Memory layer (Mem0)",
+      "plan_now": "Enterprise",
+      "plan_september": "Pro",
+      "tokens": 156,
+      "right": "10 of 10",
+      "now_right": "5 of 5",
+      "september_right": "5 of 5",
+      "now_answers": [
+        "Enterprise",
+        "Enterprise",
+        "Enterprise",
+        "Enterprise",
+        "Enterprise"
+      ],
+      "september_answers": [
+        "Pro",
+        "Pro",
+        "Pro",
+        "Pro",
+        "Pro"
+      ],
+      "now_context": "0.695  Enterprise plan deployment process.  2026-10-19\n0.687  User moves to the Enterprise plan.  2026-10-19\n0.628  User is on the Pro plan and deploys to eu-west.  2026-09-07\n0.537  User encountered issues deploying to eu-west and resolved them by reaching out via email.  2026-09-28\n0.493  User reaches out via email for incidents.  2026-09-07\n0.457  Node.js 22 builds kept failing with exit code 137, which usually indicates a memory issue. The solution was to use a larger build machine.  2026-09-28",
+      "september_context": "0.638  Enterprise plan deployment process.  2026-10-19\n0.629  User moves to the Enterprise plan.  2026-10-19\n0.582  User is on the Pro plan and deploys to eu-west.  2026-09-07\n0.514  User encountered issues deploying to eu-west and resolved them by reaching out via email.  2026-09-28\n0.466  User reaches out via email for incidents.  2026-09-07\n0.428  Node.js 22 builds kept failing with exit code 137, which usually indicates a memory issue. The solution was to use a larger build machine.  2026-09-28",
+      "bola_context": ""
+    },
+    {
+      "approach": "Temporal graph (Graphiti)",
+      "plan_now": "Enterprise",
+      "plan_september": "Unknown",
+      "tokens": 70,
+      "right": "5 of 10",
+      "now_right": "5 of 5",
+      "september_right": "0 of 5",
+      "now_answers": [
+        "Enterprise",
+        "Enterprise",
+        "Enterprise",
+        "Enterprise",
+        "Enterprise"
+      ],
+      "september_answers": [
+        "unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "unknown"
+      ],
+      "now_context": "Welcome to Enterprise, Ada. (2026-10-19 to now)\nWe moved to the Enterprise plan this morning. (2026-10-19 to now)\ndeployments to eu-west (2026-09-07 to now)\nuser deployed nodejs 22 to eu-west. (2026-09-07 to now)",
+      "september_context": "deployments to eu-west (2026-09-07 to now)\nuser received help from assistant regarding nodejs 22 builds failing with exit code 137. (2026-09-07 to 2026-10-19)\nuser deployed nodejs 22 to eu-west. (2026-09-07 to now)",
+      "bola_context": "user is on the Starter plan. (2026-10-05 to now)"
+    }
+  ]
+}

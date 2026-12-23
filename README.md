@@ -41,3 +41,25 @@ The article's call sites match the pinned libraries. A few required setup lines 
 - `true_on()` needs timezone-aware datetimes on both the edges and the day you pass in.
 
 `FINDINGS.md` records which article claims reproduced and which numbers moved.
+
+## Real model rerun
+
+`run.py` repeats the same four approaches with a real local chat model and real embeddings, then asks both plan questions five times per approach.
+
+On Windows, Graphiti uses the embedded Relate database. FalkorDB Lite does not install on Windows.
+
+The default local models are `models/Qwen2.5-1.5B-Instruct` and `models/bge-small-en-v1.5`.
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cu128
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe run.py
+```
+
+`run.py` starts a local OpenAI-compatible server, stores the conversation in each tool, prints what each store would add to the prompt, then asks:
+
+- Which plan is Ada's team on now?
+- Which plan was Ada's team on in September 2026?
+
+Each question is asked five times. The results table includes how often the answer was right. The last real-model scores are in `results/report.json`.

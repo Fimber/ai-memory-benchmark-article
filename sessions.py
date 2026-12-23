@@ -22,6 +22,11 @@ SESSIONS = [
     ]),
 ]
 
+PLAN_NOW_QUESTION = "Which plan is Ada's team on now?"
+PLAN_SEPTEMBER_QUESTION = "Which plan was Ada's team on in September 2026?"
+NOW_DAY = "2026-12-23"
+SEPTEMBER_DAY = "2026-09-15"
+
 # Fixed facts the local extractor returns for each session. Every store sees the
 # same facts, so later differences come from the stores rather than extraction.
 SESSION_FACTS = {

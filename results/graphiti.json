@@ -1,0 +1,22 @@
+{
+  "name": "Temporal graph (Graphiti)",
+  "now_context": "Welcome to Enterprise, Ada. (2026-10-19 to now)\nWe moved to the Enterprise plan this morning. (2026-10-19 to now)\ndeployments to eu-west (2026-09-07 to now)\nuser deployed nodejs 22 to eu-west. (2026-09-07 to now)",
+  "september_context": "deployments to eu-west (2026-09-07 to now)\nuser received help from assistant regarding nodejs 22 builds failing with exit code 137. (2026-09-07 to 2026-10-19)\nuser deployed nodejs 22 to eu-west. (2026-09-07 to now)",
+  "bola_context": "user is on the Starter plan. (2026-10-05 to now)",
+  "all_ada": "Welcome to Enterprise, Ada. (2026-10-19 to now)\nWe moved to the Enterprise plan this morning. (2026-10-19 to now)\ndeployments to eu-west (2026-09-07 to now)\nuser received help from assistant regarding nodejs 22 builds failing with exit code 137. (2026-09-07 to 2026-10-19)\nuser deployed nodejs 22 to eu-west. (2026-09-07 to now)",
+  "tokens": 70,
+  "raw_now": [
+    "Welcome to Enterprise, Ada. (2026-10-19 to now)",
+    "We moved to the Enterprise plan this morning. (2026-10-19 to now)",
+    "deployments to eu-west (2026-09-07 to now)",
+    "user received help from assistant regarding nodejs 22 builds failing with exit code 137. (2026-09-07 to 2026-10-19)",
+    "user deployed nodejs 22 to eu-west. (2026-09-07 to now)"
+  ],
+  "raw_september": [
+    "Welcome to Enterprise, Ada. (2026-10-19 to now)",
+    "We moved to the Enterprise plan this morning. (2026-10-19 to now)",
+    "deployments to eu-west (2026-09-07 to now)",
+    "user received help from assistant regarding nodejs 22 builds failing with exit code 137. (2026-09-07 to 2026-10-19)",
+    "user deployed nodejs 22 to eu-west. (2026-09-07 to now)"
+  ]
+}
